@@ -1,0 +1,102 @@
+@import url("https://fonts.googleapis.com/css2?family=Lilita+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lilita+One&family=Oswald:wght@200;300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lilita+One&family=Oswald:wght@200;300;400;500;600;700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap");
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+:root {
+  /* Fonts Family */
+  --roboto-font: "Roboto", sans-serif;
+  --lilita-font: "Lilita One", "cursive";
+  --oswald-font: "Oswald", sans-serif;
+
+  /* Colors */
+  --light-black: #333;
+  --light-white: #f7f7f7;
+  --light-red: #e3000e;
+  --light-grey: #f6f9fa;
+  --light-grey-2: #dddddd;
+  --white: #fff;
+  --yellow: #f7be27;
+  --grey: #757575;
+  --brown: #6f5e4d;
+  --bg-coffee: #642f21;
+}
+
+html,body {
+  font-family: var(--roboto-font);
+  background-color: var(--light-white);
+  color: var(--light-black);
+  font-size: 1rem;
+  font-weight: 300;
+  
+}
+
+h1,h2,h3,h4,h5,h6 {
+  font-family: var(--oswald-font);
+  font-weight: 500;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+p{
+  font-size: 16px;
+}
+
+a{
+  text-decoration: none;
+  color: var(--light-black);
+  transition: all 400ms ease-in-out;
+  -webkit-transition: all 400ms ease-in-out ;
+  -moz-transition: all 400ms ease-in-out ;
+  -o-transition: all 400ms ease-in-out ;
+}
+
+::-webkit-scrollbar
+{
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track
+{
+  background: var(--light-white);
+}
+::-webkit-scrollbar-thumb{
+  background-color: var(--yellow);
+}
+.order_now{
+  color: var(--light-black);
+  background-color: var(--yellow);
+  border:var(--yellow);
+  padding: 15px 38px;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  font-family: var(--oswald-font);
+  vertical-align: middle;
+  text-transform: uppercase;
+  transition: all 300ms ease-in-out;
+}
+.order_now:hover, .order_now:focus{
+  background:transparent;
+  color: var(--white);
+  border-color: var(--white);
+  border: 1px solid var(--white);
+}
+
+.btn_red{
+  background: var(--light-red);
+  color: var(--white);
+  border-color: var(--light-red);
+}
+.btn_red:hover, .btn_red:focus{
+  background:transparent;
+  color: var(--light-red);
+  border-color: var(--light-red);
+  
+}
